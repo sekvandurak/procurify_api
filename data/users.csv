@@ -1,0 +1,11 @@
+approval_delegatee,approval_delegatee.email,approval_delegatee.firstName,approval_delegatee.id,approval_delegatee.lastName,approval_delegatee.profile_image,approval_delegatee.role.name,approval_delegatee.role.type,department,email,expected_return_date,firstName,id,is_active,lastName,pending_approvals_count.bill,pending_approvals_count.expense,pending_approvals_count.order,pending_approvals_count.payment,pending_approvals_count.travel,phone,position,profile_image,role.id,role.name,role.type,user
+,,,,,,,,,contact@procurify.com,,Setup,2,True,Administrator,0,0,0,0,0,,,,3,Superuser,1,2
+,rosalee.hagstrom@cottonwoodk12.org,Associate Director,31,of Curriculum,1d825ee60ecd49f6b4ddc2c6891a3948,Business Team Specialist,1,,bailey.miranda@cottonwoodk12.org,,Business,6,True,Department,0,0,0,0,0,,Business Services Supervisor,49b992b808e44d398eb9da0e81fac56d,3,Superuser,1,13
+,,,,,,,,,stacie.ivery@cottonwoodk12.org,,Business,7,True,Office,0,0,0,0,0,916-212-6435,Director of Business,8b901084231241848b6efae7ad12b8a0,3,Superuser,1,14
+,,,,,,,,,camille.gonzales@cottonwoodk12.org,,Business,8,True,Services,0,0,0,0,0,,Business Services Coordinator,8d98328d897b4ad5bd960fc3d12862a3,3,Superuser,1,15
+,,,,,,,,,eric.sweiven@cottonwoodk12.org,,Eric,13,True,Sweiven,0,0,0,0,0,,,5f43cd93a5b54981867d7cb8d55688b2,3,Superuser,1,20
+,,,,,,,,,muzzammil.shahid@cottonwoodk12.org,,Muzzammil,14,True,Shahid,0,0,0,0,0,,,9109d0ba0ce1402cb1be76a1ec09f48f,3,Superuser,1,21
+,,,,,,,,,hasib.mohmand@cottonwoodk12.org,,Hasib,15,True,Mohmand,0,0,0,0,0,9168398119,,1d00480b02cf429aab8a171c79f2c1ad,3,Superuser,1,22
+,,,,,,,,,john.hodgson@cottonwoodk12.org,,John,16,True,Hodgson,0,0,0,0,0,,,8a1fb3169a8540ff8f180731acc4b9a7,3,Superuser,1,23
+,,,,,,,,,rugved.recharla@cottonwoodk12.org,,Rugved,17,True,Recharla,0,0,0,0,0,,,03b07b83d64742faac79b85c32b3515c,3,Superuser,1,24
+,,,,,,,,,ordering@cottonwoodk12.org,,Lead,18,True,Purchaser,0,0,927,0,0,,,010176591fea473fbfc577ddd4c108e8,7,Lead Purchaser,1,25

@@ -1,0 +1,11 @@
+activated,active,beginDate,budgetOvertureToggle,buyerAddress,catalog_permission,contactPerson,email,external_id,fax,fields_cache,fiscalYearEndDay,fiscalYearEndMonth,id,language,localCurrency,locationTimezone,logo,multipleLocations,name,phoneOne,phoneTwo,port_date,ported,purchase_filtering,separate_expense_approval,setup_stage,shippingAddress,standalone_travel_approval,timezone,url,userLimit
+True,True,2015-05-27T07:23:01-07:00,False,1,False,,cottonwood-invoicing@cottonwoodk12.org,,,{},31,12,1,1,3,US/Pacific,,False,The Cottonwood School,(530) 285-2003,,,True,False,False,FIN,2,False,-8.0,http://www.cottonwoodk12.org,0
+True,True,2025-07-21T13:57:31-07:00,True,3,False,,,,,{},,,2,1,3,,,False,No_students,1234567890,,,True,False,False,FIN,4,False,-8.0,,0
+True,True,2025-07-21T13:57:32-07:00,True,5,False,,,,,{},,,3,1,3,,,False,Withdrawn_students,1234567890,,,True,False,False,FIN,6,False,-8.0,,0
+True,True,2025-07-21T13:57:33-07:00,True,7,False,,marisajohnson3@yahoo.com,"40395, Marisa Johnson",,{},,,4,1,3,America/Los_Angeles,,False,40395 - Johnson,(916) 342-5961,,,True,False,False,FIN,8,False,-8.0,,0
+True,True,2025-07-21T13:57:34-07:00,True,9,False,,ozavor@gmail.com,"34670, Olga Zavorotny",,{},,,5,1,3,America/Los_Angeles,,False,34670 - Zavorotny,(916) 276-6602,,,True,False,False,FIN,10,False,-8.0,,0
+True,True,2025-07-21T13:57:34-07:00,True,11,False,,bowongs@gmail.com,"36212, Kaytie Wong",,{},,,6,1,3,America/Los_Angeles,,False,36212 - Wong,(916) 212-4405,,,True,False,False,FIN,12,False,-8.0,,0
+True,True,2025-07-21T13:57:34-07:00,True,13,False,,tiffanyjoyzufelt@gmail.com,"36218, Tiffany Zufelt",,{},,,7,1,3,America/Los_Angeles,,False,36218 - Zufelt,(916) 849-7837,,,True,False,False,FIN,14,False,-8.0,,0
+True,True,2025-07-21T13:57:34-07:00,True,15,False,,mnhnelson@gmail.com,"36303, Heather Nelson",,{},,,8,1,3,America/Los_Angeles,,False,36303 - Nelson,(541) 461-7054,,,True,False,False,FIN,16,False,-8.0,,0
+True,True,2025-07-21T13:57:34-07:00,True,17,False,,kandrahd@gmail.com,"36416, Kandra Muallem",,{},,,9,1,3,America/Los_Angeles,,False,36416 - Muallem,(559) 331-4513,,,True,False,False,FIN,18,False,-8.0,,0
+True,True,2025-07-21T13:57:35-07:00,True,19,False,,nit_pri@yahoo.com,"36532, Nithya Priya Ramachandran",,{},,,10,1,3,America/Los_Angeles,,False,36532 - Ramachandran,(916) 983-7949,,,True,False,False,FIN,20,False,-8.0,,0

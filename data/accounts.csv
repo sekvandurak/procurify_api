@@ -1,0 +1,11 @@
+account_code.account_type,account_code.active,account_code.code,account_code.code_length,account_code.description,account_code.id,account_code.parent,active,balance_approved,balance_purchased,budget,budget_used_approved,budget_used_purchased,department.active,department.branch.headquarter,department.branch.id,department.branch.name,department.external_id,department.id,department.name,department.punchout_email,end_datetime,id,start_datetime
+2,True,25-26,5,Instructional Materials & Services,2,,True,0.00,0.00,0.00,0.0,0.0,True,False,3,Withdrawn_students,,1,Business Department,x@cottonwoodk12.org,,3,
+0,False,DEL_1_05302517:34:40_1000,4,Office Supplies,1,,False,0.00,0.00,5000.00,0.0,0.0,True,False,3,Withdrawn_students,,1,Business Department,x@cottonwoodk12.org,,1,
+2,True,25-26,5,Instructional Materials & Services,2,,True,0.00,0.00,0.00,0.0,0.0,True,False,2,No_students,0,2,No_students,no_students@cottonwoodk12.org,,2,
+2,True,25-26,5,Instructional Materials & Services,2,,True,0.00,0.00,0.00,0.0,0.0,True,False,4,40395 - Johnson,10782,3,10782 - Isaiah Johnson - 7,ij10782@cottonwoodk12.org,,14,
+2,True,25-26,5,Instructional Materials & Services,2,,True,0.00,0.00,0.00,0.0,0.0,True,False,4,40395 - Johnson,10956,4,10956 - Elijah Johnson - 10,ej10956@cottonwoodk12.org,,15,
+2,True,25-26,5,Instructional Materials & Services,2,,True,0.00,0.00,0.00,0.0,0.0,True,False,5,34670 - Zavorotny,11372,5,11372 - Jeremy Zavorotny - 8,jz11372@cottonwoodk12.org,,17,
+2,True,25-26,5,Instructional Materials & Services,2,,True,0.00,0.00,0.00,0.0,0.0,True,False,6,36212 - Wong,11533,6,11533 - Chloe Wong - 11,cw11533@cottonwoodk12.org,,19,
+2,True,25-26,5,Instructional Materials & Services,2,,True,0.00,0.00,0.00,0.0,0.0,True,False,7,36218 - Zufelt,11538,7,11538 - Madeline Zufelt - 9,mz11538@cottonwoodk12.org,,21,
+2,True,25-26,5,Instructional Materials & Services,2,,True,0.00,0.00,0.00,0.0,0.0,True,False,7,36218 - Zufelt,11544,8,11544 - Abigail Zufelt - 11,az11544@cottonwoodk12.org,,22,
+2,True,25-26,5,Instructional Materials & Services,2,,True,0.00,0.00,0.00,0.0,0.0,True,False,8,36303 - Nelson,11659,9,11659 - Jacob Nelson - 12,jn11659@cottonwoodk12.org,,26,
